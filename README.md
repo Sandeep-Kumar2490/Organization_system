@@ -1,1 +1,2 @@
 # Organization_system
+A command-line Python Project developed as part of my 3rd semester CSE Python Project. The Organizational Hierarchy and Workload Redistribution System is designed to manage employee relationships and workloads within an organization. It represents employees in a hierarchical structure, stores their details, tracks assigned tasks and workload, and helps redistribute tasks based on employee skills and available capacity.
